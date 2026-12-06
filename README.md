@@ -1,16 +1,50 @@
-# Demarcus Miller | System Admin |
+# Demarcus Miller | Cloud Engineer |
 
 I'm a person who believes infrastructure work only matters if someone else can understand it. My focus is building practical, real-world Azure environments — then documenting them in a way that speaks to engineers *and* the business stakeholders who need to know why it matters.
 
-Below are ten labs. The newest five are built in Azure and centered on identity and access: how accounts are created, moved, synced to the cloud, restricted and secured. Underneath them is my earlier five-part portfolio, built end-to-end in Azure, covering the core pillars of enterprise IT operations: **identity → network visibility → log aggregation → process → vulnerability management.**
+Below are eleven labs. The newest six are cloud engineering labs: hosting, a two-tier network, managed databases and secrets, infrastructure as code, governance, and a migration from AWS to Azure. Underneath them are five labs on identity and access: how accounts are created, moved, synced to the cloud, restricted and secured.
 
 ## 🛠️ Tech Stack
 
-`Azure` `Windows Server` `Active Directory` `Wireshark` `Splunk` `ServiceNow` `Nessus` `PowerShell` `Linux` `Terraform` `Microsoft Entra ID` `Entra Cloud Sync` `Azure RBAC` `Azure Key Vault` `Azure CLI` `Group Policy` `NTFS / SMB`
+`Azure` `AWS` `Terraform` `Azure Migrate` `Azure Storage` `Azure SQL Database` `Azure Key Vault` `Azure Policy` `Azure RBAC` `Azure CLI` `Windows Server` `Active Directory` `Microsoft Entra ID` `Entra Cloud Sync` `Group Policy` `NTFS / SMB` `PowerShell` `Linux` `Wireshark` `Splunk` `ServiceNow` `Nessus`
 
 ## 📂 Featured Projects
 
-**Newest: identity and access**
+**Newest: cloud engineering**
+
+### 🌐 Lab 1 — Hosting a Static Website in Azure
+A one-page website served straight from an Azure storage account, with no web server to build or patch. Checked from the browser and PowerShell, then everything deleted and confirmed gone.
+
+🔗 [View Repository →](https://github.com/dmill1mb/azure-static-website-lab)
+
+### 🧱 Lab 2 — Secure Two-Tier Web Application
+A web server in a public subnet and a database server in a private subnet with no public address, with network security group rules deciding who can reach the database. Built, then checked.
+
+🔗 [View Repository →](https://github.com/dmill1mb/azure-2-tier-web-lab)
+
+### 🔑 Lab 3 — Modernizing to PaaS and Securing Secrets (builds on Lab 2)
+Replaces the self-managed database server from Lab 2 with Azure SQL Database, then stores the password in Azure Key Vault so the web server reads it with its own identity and no password sits in code.
+
+🔗 [View Repository →](https://github.com/dmill1mb/Modernize-to-SQL-PaaS)
+
+### 🏗️ Lab 4 — Infrastructure as Code with Terraform
+Terraform deploys a resource group, a virtual network and a subnet, adds a network security group to the running environment, and tears everything down with one command.
+
+🔗 [View Repository →](https://github.com/dmill1mb/Infrastructure-as-Code-with-Terraform)
+
+### 🧭 Lab 5 — Governance and Security Hardening
+Three controls on one resource group: a Reader role so a junior developer can look but not touch, a policy that blocks expensive virtual machine sizes, and a budget.
+
+🔗 [View Repository →](https://github.com/dmill1mb/Governance-and-Security-Hardening)
+
+### ☁️ Lab 6 — Moving an AWS EC2 Server to Azure with Azure Migrate
+Assessment, replication, a test copy and a cutover, with a check that the name, accounts and firewall rules arrive intact, then teardown of both clouds in order.
+
+🔗 [View Repository →](https://github.com/dmill1mb/AWS-to-Azure-Migration)
+
+---
+
+**Identity and access**
 
 ### 🗂️ Lab 1 — Identity Lifecycle on Active Directory
 One domain controller and twenty users, taken through joiners, movers, leavers and an audit against least privilege. Every script runs from outside with a dry-run switch.
@@ -36,35 +70,6 @@ Active Directory, NTFS permissions and SMB file services on Azure, deployed with
 Multi-factor authentication on the free Entra ID tier: registration, number matching, sign-in and audit logs, revoking sessions and a passkey.
 
 🔗 [View Repository →](https://github.com/dmill1mb/azure-entra-mfa-lab)
-
----
-
-**Earlier portfolio: visibility, detection and vulnerability management**
-
-### 🔐 Lab 1 — Active Directory Deployment
-Stood up a Windows Server 2025 domain controller in Azure, configured Group Policy Objects, and joined client machines to the domain — establishing the identity foundation the rest of this portfolio builds on.
-
-🔗 [View Repository →](https://github.com/dmill1mb/Lab-1-Active-Directory)
-
-### 📡 Lab 2 — Network Traffic Analysis with Wireshark
-Captured and decoded live traffic to break down DNS resolution, TCP handshakes, and the difference between HTTP and HTTPS at the packet level — turning raw captures into a plain-language explanation of what's actually happening on the wire.
-
-🔗 [View Repository →](https://github.com/dmill1mb/Lab-2-WireShark-Network-analysis)
-
-### 📊 Lab 3 — SIEM Implementation with Splunk
-Forwarded Windows event logs to a Linux-based Splunk Enterprise instance, simulated real security events (account lockouts, failed logins), and built custom dashboards and alerts to surface them in real time.
-
-🔗 [View Repository →](https://github.com/dmill1mb/Lab-3-Splunk)
-
-### 🎫 Lab 4 — ITSM Workflow with ServiceNow
-Managed the full incident lifecycle in a ServiceNow Personal Developer Instance — service catalog requests, change management, and reporting dashboards — modeling how IT operations run day to day.
-
-🔗 [View Repository →](https://github.com/dmill1mb/Lab-4-ServiceNow)
-
-### 🛡️ Lab 5 — Vulnerability Management with Nessus
-Deployed Nessus on an Azure Ubuntu Server VM, discovered CVE-2013-3900, and remediated it via a PowerShell registry fix across both the 64-bit and WOW64 paths — closing the loop from scan to fix.
-
-🔗 [View Repository →](https://github.com/dmill1mb/Lab-5-Nessus-Vulnerability-Scanning)
 
 ## 📫 Let's Connect
 
