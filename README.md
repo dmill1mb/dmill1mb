@@ -73,10 +73,6 @@ Multi-factor authentication on the free Entra ID tier: registration, number matc
 
 ## 📫 Let's Connect
 
-📄 Resume: [Demarcus Miller Resume (PDF)](https://github.com/user-attachments/files/31583126/Demarcus.Miller.Resume.1.pdf)
-
-💼 LinkedIn: [www.linkedin.com/in/miller-demarcus](https://www.linkedin.com/in/miller-demarcus)
-
 📱 Phone: (501) 502-3477
 
 ✉️ Email: [millersdemarcus@gmail.com](mailto:millersdemarcus@gmail.com)
